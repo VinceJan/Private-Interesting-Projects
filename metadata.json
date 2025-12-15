@@ -1,0 +1,5 @@
+{
+  "name": "RankMaster AI - 从夯到拉",
+  "description": "An AI-powered tier list maker. Generate items from a topic using Gemini or upload your own photos, then drag and drop to rank them from God Tier to Trash Tier.",
+  "requestFramePermissions": []
+}
